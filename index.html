@@ -19,7 +19,6 @@
             min-height: 100vh;
             position: relative;
         }
-        /* تظليل خفيف جداً وهادي فقط ليضل الكلام واضح بدون ما يخفي الصورة */
         .bg-tint {
             position: fixed;
             top: 0;
@@ -29,7 +28,6 @@
             background: linear-gradient(180deg, rgba(15, 5, 20, 0.45) 0%, rgba(10, 5, 15, 0.25) 50%, rgba(10, 5, 15, 0.65) 100%);
             z-index: 0;
         }
-        /* شريط علوي رفيع للخدمات بدون ما ياخد حجم */
         .ticker-bar {
             position: relative;
             z-index: 2;
@@ -47,7 +45,6 @@
             position: relative;
             z-index: 1;
         }
-        /* منطقة الشعار والاسم بدون أي مربع أسود */
         .hero-header {
             margin-bottom: 28px;
         }
@@ -89,7 +86,6 @@
             letter-spacing: 1.5px;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
         }
-        /* سطر الترحيب وكشف الجهاز بشكل ناعم */
         .device-pill {
             display: inline-block;
             background: rgba(0, 0, 0, 0.45);
@@ -102,7 +98,6 @@
             color: #fff8dc;
             text-shadow: 0 1px 4px #000000;
         }
-        /* الأزرار */
         .buttons-wrap {
             display: flex;
             flex-wrap: wrap;
@@ -112,10 +107,10 @@
         .btn {
             display: inline-block;
             text-decoration: none;
-            min-width: 260px;
-            padding: 20px 30px;
+            min-width: 280px;
+            padding: 22px 34px;
             border-radius: 16px;
-            font-size: 25px;
+            font-size: 26px;
             font-weight: 900;
             transition: all 0.25s ease;
         }
@@ -130,20 +125,6 @@
             color: #8f6800;
             border-color: #ffd700;
             transform: translateY(-4px);
-        }
-        .btn-red {
-            background: linear-gradient(145deg, rgba(215, 0, 45, 0.9), rgba(135, 0, 28, 0.94));
-            color: #ffffff;
-            border: 2px solid rgba(255, 255, 255, 0.9);
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
-            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-        }
-        .btn-red:hover, .btn-red:focus {
-            background: #ffffff;
-            color: #99001f;
-            border-color: #dc143c;
-            transform: translateY(-4px);
-            text-shadow: none;
         }
         .btn-sub {
             display: block;
@@ -180,11 +161,6 @@
             <a href="g2all/index.html" class="btn btn-gold">
                 من 5.05 إلى 14.02
                 <span class="btn-sub">الإصدار الشامل الذهبي</span>
-            </a>
-
-            <a href="900/index.html" class="btn btn-red">
-                PS4 9.00
-                <span class="btn-sub">الإصدار الملكي المستقر</span>
             </a>
         </div>
     </div>
