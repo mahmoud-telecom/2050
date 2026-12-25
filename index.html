@@ -11,38 +11,51 @@
             padding: 0;
         }
         body {
-            background: radial-gradient(circle at top, #4a0010 0%, #140005 45%, #050507 100%);
+            background: #050507 url('bg.jpg') no-repeat center center fixed;
+            background-size: cover;
             color: #ffffff;
             font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
             text-align: center;
             min-height: 100vh;
             padding: 30px 15px;
+            position: relative;
+        }
+        /* طبقة التعتيم الملكية لإبراز النصوص والأزرار فوق صورة الألعاب */
+        .bg-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, rgba(10, 0, 5, 0.55) 0%, rgba(5, 5, 8, 0.85) 100%);
+            z-index: 0;
         }
         .container {
             max-width: 820px;
             margin: 0 auto;
+            position: relative;
+            z-index: 1;
         }
         /* البطاقة الملكية العلوية */
         .royal-card {
-            background: linear-gradient(160deg, rgba(35, 0, 10, 0.92), rgba(10, 10, 15, 0.96));
+            background: linear-gradient(160deg, rgba(28, 0, 8, 0.82), rgba(8, 8, 12, 0.88));
             border: 2px solid #f0f0f0;
             border-radius: 24px;
-            padding: 30px 20px;
+            padding: 28px 20px;
             margin-bottom: 35px;
-            box-shadow: 0 0 35px rgba(220, 20, 60, 0.5), inset 0 0 20px rgba(255, 255, 255, 0.08);
-            position: relative;
+            box-shadow: 0 0 35px rgba(220, 20, 60, 0.6), inset 0 0 20px rgba(255, 255, 255, 0.08);
         }
         .logo-ring {
             display: inline-block;
             padding: 6px;
             border-radius: 50%;
             background: linear-gradient(135deg, #ffffff, #dc143c, #ffffff);
-            box-shadow: 0 0 30px rgba(220, 20, 60, 0.8), 0 0 15px rgba(255, 255, 255, 0.5);
-            margin-bottom: 18px;
+            box-shadow: 0 0 30px rgba(220, 20, 60, 0.85), 0 0 15px rgba(255, 255, 255, 0.5);
+            margin-bottom: 16px;
         }
         .logo {
-            width: 165px;
-            height: 165px;
+            width: 160px;
+            height: 160px;
             border-radius: 50%;
             object-fit: contain;
             background: #ffffff;
@@ -54,21 +67,22 @@
             font-weight: 900;
             letter-spacing: 1px;
             color: #ffffff;
-            text-shadow: 0 0 15px rgba(220, 20, 60, 0.95), 0 3px 6px #000000;
+            text-shadow: 0 0 18px rgba(220, 20, 60, 1), 0 3px 6px #000000;
             margin-bottom: 8px;
         }
         .divider {
             width: 180px;
             height: 3px;
             background: linear-gradient(90deg, transparent, #ffffff, #dc143c, #ffffff, transparent);
-            margin: 12px auto 18px auto;
+            margin: 12px auto 16px auto;
             border-radius: 5px;
         }
         .address {
             font-size: 19px;
-            color: #e8e8e8;
+            color: #f2f2f2;
             margin-bottom: 14px;
             font-weight: bold;
+            text-shadow: 0 2px 6px #000000;
         }
         .phone-badge {
             display: inline-block;
@@ -81,19 +95,17 @@
             border: 2px solid #ffffff;
             direction: ltr;
             letter-spacing: 2px;
-            box-shadow: 0 0 18px rgba(220, 20, 60, 0.7);
+            box-shadow: 0 0 20px rgba(220, 20, 60, 0.8);
         }
-        /* عنوان القسم */
         .section-title {
-            font-size: 24px;
+            font-size: 25px;
             color: #ffffff;
             margin-bottom: 22px;
-            text-shadow: 0 2px 8px #000000;
+            text-shadow: 0 2px 10px #000000, 0 0 12px rgba(220, 20, 60, 0.8);
         }
         .section-title span {
-            color: #ff4d6d;
+            color: #ffd700;
         }
-        /* شبكة الأزرار الاحترافية */
         .buttons-wrap {
             display: flex;
             flex-wrap: wrap;
@@ -110,35 +122,32 @@
             font-size: 25px;
             font-weight: 900;
             transition: all 0.25s ease;
-            position: relative;
         }
-        /* الزر الملكي الذهبي الألماسي */
         .btn-pro-gold {
             background: linear-gradient(145deg, #ffd700 0%, #c99700 50%, #8f6800 100%);
             color: #0b0b0f;
             border: 3px solid #fff8cc;
-            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.45), inset 0 2px 4px rgba(255, 255, 255, 0.7);
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.8), 0 0 22px rgba(255, 215, 0, 0.5);
         }
         .btn-pro-gold:hover, .btn-pro-gold:focus {
             background: #ffffff;
             color: #8f6800;
             border-color: #ffd700;
-            box-shadow: 0 0 30px rgba(255, 215, 0, 0.9);
+            box-shadow: 0 0 32px rgba(255, 215, 0, 0.95);
             transform: translateY(-4px);
         }
-        /* الزر الملكي الأحمر الألماسي */
         .btn-pro-red {
             background: linear-gradient(145deg, #e6002e 0%, #99001f 55%, #5c0012 100%);
             color: #ffffff;
             border: 3px solid #f0f0f0;
-            box-shadow: 0 8px 25px rgba(220, 20, 60, 0.55), inset 0 2px 4px rgba(255, 255, 255, 0.35);
-            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.8), 0 0 22px rgba(220, 20, 60, 0.65);
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
         }
         .btn-pro-red:hover, .btn-pro-red:focus {
             background: #ffffff;
             color: #99001f;
             border-color: #dc143c;
-            box-shadow: 0 0 30px rgba(255, 255, 255, 0.9);
+            box-shadow: 0 0 32px rgba(255, 255, 255, 0.95);
             transform: translateY(-4px);
             text-shadow: none;
         }
@@ -147,18 +156,20 @@
             font-size: 14px;
             font-weight: normal;
             margin-top: 6px;
-            opacity: 0.9;
+            opacity: 0.95;
         }
-        /* تذييل الصفحة */
         .footer {
             font-size: 14px;
-            color: #999999;
-            border-top: 1px solid rgba(255, 255, 255, 0.12);
+            color: #cccccc;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
             padding-top: 15px;
+            text-shadow: 0 1px 4px #000000;
         }
     </style>
 </head>
 <body>
+
+    <div class="bg-overlay"></div>
 
     <div class="container">
         <div class="royal-card">
