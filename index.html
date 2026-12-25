@@ -3,109 +3,191 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>محمود للاتصالات - هوست PS4</title>
+    <title>محمود للاتصالات | البوابة الملكية</title>
     <style>
-        body {
-            background: linear-gradient(135deg, #0b0b0f, #2b0008, #120004);
-            color: #ffffff;
-            font-family: Tahoma, Arial, sans-serif;
-            text-align: center;
+        * {
+            box-sizing: border-box;
             margin: 0;
-            padding: 20px;
-            min-height: 100vh;
+            padding: 0;
         }
-        .header {
-            border: 2px solid #e0e0e0;
-            border-radius: 18px;
-            padding: 25px 20px;
-            max-width: 750px;
-            margin: 15px auto 30px auto;
-            background: rgba(20, 0, 5, 0.75);
-            box-shadow: 0 0 25px rgba(220, 20, 60, 0.45);
+        body {
+            background: radial-gradient(circle at top, #4a0010 0%, #140005 45%, #050507 100%);
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+            text-align: center;
+            min-height: 100vh;
+            padding: 30px 15px;
+        }
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+        }
+        /* البطاقة الملكية العلوية */
+        .royal-card {
+            background: linear-gradient(160deg, rgba(35, 0, 10, 0.92), rgba(10, 10, 15, 0.96));
+            border: 2px solid #f0f0f0;
+            border-radius: 24px;
+            padding: 30px 20px;
+            margin-bottom: 35px;
+            box-shadow: 0 0 35px rgba(220, 20, 60, 0.5), inset 0 0 20px rgba(255, 255, 255, 0.08);
+            position: relative;
+        }
+        .logo-ring {
+            display: inline-block;
+            padding: 6px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ffffff, #dc143c, #ffffff);
+            box-shadow: 0 0 30px rgba(220, 20, 60, 0.8), 0 0 15px rgba(255, 255, 255, 0.5);
+            margin-bottom: 18px;
         }
         .logo {
-            width: 170px;
-            height: 170px;
+            width: 165px;
+            height: 165px;
+            border-radius: 50%;
             object-fit: contain;
             background: #ffffff;
-            border-radius: 50%;
-            padding: 8px;
-            border: 3px solid #dc143c;
-            box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
-            margin-bottom: 15px;
+            display: block;
+            padding: 6px;
         }
-        h1 {
+        .shop-name {
+            font-size: 40px;
+            font-weight: 900;
+            letter-spacing: 1px;
             color: #ffffff;
-            text-shadow: 0 0 10px #dc143c;
-            font-size: 36px;
-            margin: 5px 0 10px 0;
+            text-shadow: 0 0 15px rgba(220, 20, 60, 0.95), 0 3px 6px #000000;
+            margin-bottom: 8px;
         }
-        .info {
-            font-size: 18px;
-            color: #f0f0f0;
-            margin: 6px 0;
+        .divider {
+            width: 180px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ffffff, #dc143c, #ffffff, transparent);
+            margin: 12px auto 18px auto;
+            border-radius: 5px;
         }
-        .phone {
-            font-size: 22px;
-            color: #ff4d6d;
+        .address {
+            font-size: 19px;
+            color: #e8e8e8;
+            margin-bottom: 14px;
             font-weight: bold;
-            direction: ltr;
-            display: inline-block;
-            margin-top: 8px;
         }
-        .grid {
+        .phone-badge {
+            display: inline-block;
+            background: linear-gradient(90deg, #b30024, #e6002e, #b30024);
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: bold;
+            padding: 8px 28px;
+            border-radius: 50px;
+            border: 2px solid #ffffff;
+            direction: ltr;
+            letter-spacing: 2px;
+            box-shadow: 0 0 18px rgba(220, 20, 60, 0.7);
+        }
+        /* عنوان القسم */
+        .section-title {
+            font-size: 24px;
+            color: #ffffff;
+            margin-bottom: 22px;
+            text-shadow: 0 2px 8px #000000;
+        }
+        .section-title span {
+            color: #ff4d6d;
+        }
+        /* شبكة الأزرار الاحترافية */
+        .buttons-wrap {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 20px;
-            max-width: 700px;
-            margin: 0 auto 30px auto;
+            gap: 22px;
+            margin-bottom: 40px;
         }
         .btn {
-            background: linear-gradient(145deg, #b30024, #7a0018);
-            color: #ffffff;
+            display: inline-block;
             text-decoration: none;
-            font-size: 24px;
-            font-weight: bold;
-            padding: 20px 40px;
-            border-radius: 12px;
-            border: 2px solid #e6e6e6;
-            min-width: 180px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
-            transition: 0.2s;
+            min-width: 260px;
+            padding: 22px 30px;
+            border-radius: 16px;
+            font-size: 25px;
+            font-weight: 900;
+            transition: all 0.25s ease;
+            position: relative;
         }
-        .btn:hover {
+        /* الزر الملكي الذهبي الألماسي */
+        .btn-pro-gold {
+            background: linear-gradient(145deg, #ffd700 0%, #c99700 50%, #8f6800 100%);
+            color: #0b0b0f;
+            border: 3px solid #fff8cc;
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.45), inset 0 2px 4px rgba(255, 255, 255, 0.7);
+        }
+        .btn-pro-gold:hover, .btn-pro-gold:focus {
+            background: #ffffff;
+            color: #8f6800;
+            border-color: #ffd700;
+            box-shadow: 0 0 30px rgba(255, 215, 0, 0.9);
+            transform: translateY(-4px);
+        }
+        /* الزر الملكي الأحمر الألماسي */
+        .btn-pro-red {
+            background: linear-gradient(145deg, #e6002e 0%, #99001f 55%, #5c0012 100%);
+            color: #ffffff;
+            border: 3px solid #f0f0f0;
+            box-shadow: 0 8px 25px rgba(220, 20, 60, 0.55), inset 0 2px 4px rgba(255, 255, 255, 0.35);
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+        }
+        .btn-pro-red:hover, .btn-pro-red:focus {
             background: #ffffff;
             color: #99001f;
             border-color: #dc143c;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.9);
+            transform: translateY(-4px);
+            text-shadow: none;
         }
-        .btn-gold {
-            background: linear-gradient(145deg, #d4af37, #9c7a19);
-            color: #000000;
-            border-color: #fff3b0;
-            box-shadow: 0 0 18px rgba(212, 175, 55, 0.55);
+        .btn-sub {
+            display: block;
+            font-size: 14px;
+            font-weight: normal;
+            margin-top: 6px;
+            opacity: 0.9;
         }
-        .btn-gold:hover {
-            background: #fff3b0;
-            color: #000000;
-            border-color: #d4af37;
+        /* تذييل الصفحة */
+        .footer {
+            font-size: 14px;
+            color: #999999;
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+            padding-top: 15px;
         }
     </style>
 </head>
 <body>
 
-    <div class="header">
-        <img src="logo.png" alt="شعار محمود للاتصالات" class="logo">
-        <h1>محمود للاتصالات</h1>
-        <div class="info">العنوان: ريف دمشق - دير عطية - خلف البلدية</div>
-        <div class="phone">📞 0930892050</div>
-    </div>
+    <div class="container">
+        <div class="royal-card">
+            <div class="logo-ring">
+                <img src="logo.png" alt="شعار محمود للاتصالات" class="logo">
+            </div>
+            <div class="shop-name">محمود للاتصالات</div>
+            <div class="divider"></div>
+            <div class="address">📍 ريف دمشق - دير عطية - خلف البلدية</div>
+            <div class="phone-badge">📞 0930892050</div>
+        </div>
 
-    <h2>اختر نظام جهازك (PS4)</h2>
+        <h2 class="section-title">اختر <span>نظام جهازك</span> للبدء</h2>
 
-    <div class="grid">
-        <a href="g2all/index.html" class="btn btn-gold">من 5.05 إلى 14.02</a>
-        <a href="900/index.html" class="btn">PS4 9.00</a>
+        <div class="buttons-wrap">
+            <a href="g2all/index.html" class="btn btn-pro-gold">
+                من 5.05 إلى 14.02
+                <span class="btn-sub">الإصدار الشامل الذهبي</span>
+            </a>
+
+            <a href="900/index.html" class="btn btn-pro-red">
+                PS4 9.00
+                <span class="btn-sub">الإصدار الملكي المستقر</span>
+            </a>
+        </div>
+
+        <div class="footer">
+            جميع الحقوق محفوظة © محمود للاتصالات - دير عطية
+        </div>
     </div>
 
 </body>
