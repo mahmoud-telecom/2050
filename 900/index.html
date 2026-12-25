@@ -20,15 +20,38 @@
         background: rgba(10, 5, 15, 0.62);
         z-index: -1;
       }
+      .header {
+        margin-top: 85px !important;
+        text-align: center !important;
+        position: relative !important;
+        z-index: 2 !important;
+      }
+      .header-title {
+        font-size: 46px !important;
+        font-weight: 900 !important;
+        color: #ffffff !important;
+        text-shadow: 0 4px 15px #000000, 0 0 15px #dc143c !important;
+        line-height: 1.3 !important;
+        direction: rtl !important;
+      }
+      .shop-sub-wrap {
+        text-align: center !important;
+        margin: 12px 0 22px 0 !important;
+        position: relative !important;
+        z-index: 2 !important;
+      }
       .shop-sub {
-        text-align: center;
-        color: #ff4d6d;
-        font-size: 16px;
-        font-weight: bold;
-        text-shadow: 0 2px 6px #000;
-        margin-top: -8px;
-        margin-bottom: 10px;
-        direction: rtl;
+        display: inline-block !important;
+        background: rgba(180, 0, 36, 0.88) !important;
+        color: #ffffff !important;
+        font-size: 24px !important;
+        font-weight: bold !important;
+        padding: 8px 28px !important;
+        border-radius: 50px !important;
+        border: 2px solid rgba(255, 255, 255, 0.85) !important;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6) !important;
+        text-shadow: 0 2px 6px #000000 !important;
+        direction: rtl !important;
       }
     </style>
   </head>
@@ -43,9 +66,11 @@
     </div>
 
     <div class="header">
-      <div class="header-title" id="header-title">محمود للاتصالات - PSFree</div>
+      <div class="header-title" id="header-title">محمود للاتصالات</div>
     </div>
-    <div class="shop-sub">ريف دمشق - دير عطية - خلف البلدية | 0930892050</div>
+    <div class="shop-sub-wrap">
+      <div class="shop-sub">📍 ريف دمشق - دير عطية - خلف البلدية | 📞 0930892050</div>
+    </div>
 
     <pre id="update-results" style="white-space: pre-wrap; margin-top: 10px;"></pre>
 
