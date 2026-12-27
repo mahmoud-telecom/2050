@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>محمود للاتصالات | PS4 9.00</title>
+        <style>
+            @font-face {
+                font-family: 'logging';
+                src: url('fonts/LiberationMono-Regular.ttf');
+            }
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+            body {
+                background: #120814 url('../bg.jpg') no-repeat center center fixed;
+                background-size: cover;
+                color: #ffffff;
+                font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+                text-align: center;
+                min-height: 100vh;
+                padding: 35px 15px;
+                position: relative;
+            }
+            body::before {
+                content: "";
+                position: fixed;
+                top: 0; left: 0; width: 100%; height: 100%;
+                background: rgba(12, 4, 16, 0.68);
+                z-index: -1;
+            }
+            .shop-title {
+                font-size: 46px;
+                font-weight: 900;
+                color: #ffffff;
+                text-shadow: 0 4px 15px #000000, 0 0 15px #dc143c;
+                margin-bottom: 10px;
+            }
+            .shop-info {
+                display: inline-block;
+                background: rgba(139, 0, 28, 0.9);
+                color: #ffffff;
+                font-size: 20px;
+                font-weight: bold;
+                padding: 8px 26px;
+                border-radius: 50px;
+                border: 2px solid rgba(255, 255, 255, 0.85);
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+                margin-bottom: 22px;
+            }
+            .status-badge {
+                font-size: 22px;
+                font-weight: bold;
+                color: #ffd700;
+                text-shadow: 0 2px 8px #000000;
+                margin-bottom: 18px;
+            }
+            #console {
+                font-family: 'logging', monospace;
+                direction: ltr;
+                text-align: left;
+                background: rgba(0, 0, 0, 0.72);
+                color: #00ff88;
+                border: 2px solid rgba(220, 20, 60, 0.75);
+                border-radius: 14px;
+                padding: 18px;
+                max-width: 780px;
+                min-height: 180px;
+                margin: 0 auto;
+                font-size: 16px;
+                white-space: pre-wrap;
+                overflow-x: auto;
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+            }
+        </style>
+        <script>
+        if (window.applicationCache.status=='0')
+        {
+          window.location.replace("cache.html");
+        }
+        </script>
+    </head>
+    <body>
+        <div class="shop-title">محمود للاتصالات</div>
+        <div class="shop-info">📍 ريف دمشق - دير عطية - خلف البلدية | 📞 0930892050</div>
+        <div class="status-badge">⚡ جاري تفعيل تعديل PS4 9.00 (PSFree-Lapse) — يرجى الانتظار...</div>
+        <pre id="console"></pre>
+    </body>
+    <script type="module" src="./alert.mjs"></script>
+</html>
